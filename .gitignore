@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+.cache/
+*.egg-info/
+.venv/
+# keep results folder structure but not heavy per-run artefacts
+results/*
+!results/.gitkeep
+!results/report.md
+!results/figures/
+checkpoints/*
+!checkpoints/.gitkeep
+!checkpoints/*.json
